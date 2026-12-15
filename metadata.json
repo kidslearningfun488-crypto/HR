@@ -1,0 +1,6 @@
+{
+  "name": "LekhaBill Studio",
+  "description": "Pro Indian GST Invoice, Bill Generator & Print Design Studio with pre-built Indian templates, live UPI QR, and AI prompt drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
